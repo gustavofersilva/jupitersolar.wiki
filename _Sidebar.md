@@ -10,7 +10,3 @@
    
    3.2 [Palavras-Chave](https://github.com/gustavofersilva/jupitersolar/wiki/Palavras-Chave)
 
-4. Arquitetura da Informação
-
-   4.1 [Estrutura de Navegação](https://github.com/gustavofersilva/jupitersolar/wiki/Estrutura)
-

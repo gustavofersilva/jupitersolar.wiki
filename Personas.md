@@ -1,8 +1,8 @@
-Jupiter Solar
+# Júpiter Solar
 
 Venda de produtos e serviços de energia solar.
 
-Público Alvo / Persona  : Steve
+Público Alvo / Persona: Steve
 
 Dono de empresa
 
